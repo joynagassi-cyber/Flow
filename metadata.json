@@ -1,0 +1,6 @@
+{
+  "name": "Flow - Citations & Versets",
+  "description": "Application de citations bibliques et de grandes figures historiques avec favoris, mode sombre et notifications quotidiennes.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

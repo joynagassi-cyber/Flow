@@ -1,0 +1,6 @@
+<resources>
+    <string name="app_name">Flow - Citations &amp; Versets</string>
+    <string name="channel_id">daily_quotes_channel</string>
+    <string name="channel_name">Inspiration Quotidienne</string>
+    <string name="channel_desc">Notifications de citations quotidiennes</string>
+</resources>

@@ -1,0 +1,452 @@
+[
+  {
+    "id": 1,
+    "quote": "Ta parole est une lampe à mes pieds, et une lumière sur mon sentier.",
+    "author": "Psaume 119:105",
+    "category": "Versets Bibliques",
+    "type": "bible",
+    "context": "Un psaume de sagesse célébrant la Parole de Dieu comme guide spirituel et moral quotidien.",
+    "reflection": "La vérité divine éclaire chaque pas sur notre chemin, offrant sérénité et direction même au milieu de l'obscurité."
+  },
+  {
+    "id": 2,
+    "quote": "Confie-toi en l'Éternel de tout ton cœur, et ne t'appuie pas sur ta sagesse.",
+    "author": "Proverbes 3:5",
+    "category": "Versets Bibliques",
+    "type": "bible",
+    "context": "Invitation du livre des Proverbes à placer son entière confiance dans la providence divine.",
+    "reflection": "L'abandon confiant libère de l'anxiété et permet de s'élever au-dessus de nos limitations humaines."
+  },
+  {
+    "id": 3,
+    "quote": "Priez sans cesse.",
+    "author": "1 Thessaloniciens 5:17",
+    "category": "Versets Bibliques",
+    "type": "bible",
+    "context": "Exhortation de l'apôtre Paul à maintenir un état constant de gratitude et d'orientation intérieure.",
+    "reflection": "La prière perpétuelle est une présence consciente et tranquille, un dialogue permanent de l'âme avec le divin."
+  },
+  {
+    "id": 4,
+    "quote": "Si quelqu'un est en Christ, il est une nouvelle créature. Les choses anciennes sont passées; voici, toutes choses sont devenues nouvelles.",
+    "author": "2 Corinthiens 5:17",
+    "category": "Versets Bibliques",
+    "type": "bible",
+    "context": "Lettre de saint Paul aux Corinthiens proclamant la régénération spirituelle.",
+    "reflection": "Chaque jour offre l'opportunité d'un nouveau départ, libéré du fardeau du passé."
+  },
+  {
+    "id": 5,
+    "quote": "Veillez, demeurez fermes dans la foi, soyez des hommes, fortifiez-vous.",
+    "author": "1 Corinthiens 16:13",
+    "category": "Versets Bibliques",
+    "type": "bible",
+    "context": "Appel à la persévérance et au courage intérieur face aux épreuves de la vie.",
+    "reflection": "La force intérieure naît de la foi inébranlable et d'une vigilance tranquille au quotidien."
+  },
+  {
+    "id": 6,
+    "quote": "Tout ce que vous faites, faites-le de bon cœur, comme pour le Seigneur et non pour des hommes.",
+    "author": "Colossiens 3:23",
+    "category": "Versets Bibliques",
+    "type": "bible",
+    "context": "Conseil apostolique sur l'intention sacrée derrière nos actions quotidiennes.",
+    "reflection": "L'excellence et la sincérité transforment les tâches les plus humbles en une œuvre pleine de sens."
+  },
+  {
+    "id": 7,
+    "quote": "Car là où est votre trésor, là aussi sera votre cœur.",
+    "author": "Luc 12:34",
+    "category": "Versets Bibliques",
+    "type": "bible",
+    "context": "Enseignement de Jésus dans l'Évangile selon saint Luc sur les véritables valeurs.",
+    "reflection": "Ce à quoi nous accordons notre attention et notre amour façonne l'essence même de notre être."
+  },
+  {
+    "id": 8,
+    "quote": "Je puis tout par celui qui me fortifie.",
+    "author": "Philippiens 4:13",
+    "category": "Versets Bibliques",
+    "type": "bible",
+    "context": "Déclaration d'assurance et de sérénité de l'apôtre Paul depuis sa captivité.",
+    "reflection": "La puissance véritable vient de la grâce divine reçue au fond du cœur."
+  },
+  {
+    "id": 9,
+    "quote": "Et mon Dieu pourvoira à tous vos besoins selon sa richesse, avec gloire, en Jésus Christ.",
+    "author": "Philippiens 4:19",
+    "category": "Versets Bibliques",
+    "type": "bible",
+    "context": "Promesse de la bienveillance divine pour ceux qui marchent dans la foi.",
+    "reflection": "La sérénité naît de la certitude que nous sommes continuellement soutenus et guidés."
+  },
+  {
+    "id": 10,
+    "quote": "Car je connais les projets que j'ai formés sur vous, dit l'Éternel, projets de paix et non de malheur, afin de vous donner un avenir et de l'espérance.",
+    "author": "Jérémie 29:11",
+    "category": "Versets Bibliques",
+    "type": "bible",
+    "context": "Parole d'espoir adressée par le prophète Jérémie aux exilés à Babylone.",
+    "reflection": "Même dans la nuit de l'épreuve, un dessein de lumière et de paix se prépare pour nous."
+  },
+  {
+    "id": 11,
+    "quote": "A celui qui est ferme dans ses sentiments tu assures la paix, la paix, parce qu'il se confie en toi.",
+    "author": "Ésaïe 26:3",
+    "category": "Versets Bibliques",
+    "type": "bible",
+    "context": "Chant de louange d'Ésaïe sur la paix profonde accordée aux âmes constantes.",
+    "reflection": "La stabilité du cœur produit un calme inaltérable face aux tempêtes de l'existence."
+  },
+  {
+    "id": 12,
+    "quote": "Si quelqu'un d'entre vous manque de sagesse, qu'il la demande à Dieu qui donne à tous simplement et sans reproche, et elle lui sera donnée.",
+    "author": "Jacques 1:5",
+    "category": "Versets Bibliques",
+    "type": "bible",
+    "context": "Conseil pratique de la lettre de saint Jacques sur la recherche du discernement.",
+    "reflection": "La sagesse s'obtient par une humble prière et une ouverture d'esprit réceptive."
+  },
+  {
+    "id": 13,
+    "quote": "L'Éternel est mon berger: je ne manquerai de rien.",
+    "author": "Psaume 23:1",
+    "category": "Versets Bibliques",
+    "type": "bible",
+    "context": "Le célèbre cantique de David exprimant la confiance absolue en la protection divine.",
+    "reflection": "Guidés par le bon Berger, nous marchons avec assurance dans les prés paisibles de la paix."
+  },
+  {
+    "id": 14,
+    "quote": "Oui, le bonheur et la grâce m'accompagneront tous les jours de ma vie, et j'habiterai dans la maison de l'Éternel jusqu'à la fin de mes jours.",
+    "author": "Psaume 23:6",
+    "category": "Versets Bibliques",
+    "type": "bible",
+    "context": "Conclusion victorieuse du Psaume 23.",
+    "reflection": "La bonté divine est une ombre bienveillante qui nous accompagne à chaque étape du voyage."
+  },
+  {
+    "id": 15,
+    "quote": "Nous savons, du reste, que toutes choses concourent au bien de ceux qui aiment Dieu, de ceux qui sont appelés selon son dessein.",
+    "author": "Romains 8:28",
+    "category": "Versets Bibliques",
+    "type": "bible",
+    "context": "Épître aux Romains, affirmant le sens providentiel des événements de la vie.",
+    "reflection": "Chaque obstacle devient un instrument de croissance et d'élévation lorsque l'amour habite notre âme."
+  },
+  {
+    "id": 16,
+    "quote": "Si Dieu est pour nous, qui sera contre nous?",
+    "author": "Romains 8:31",
+    "category": "Versets Bibliques",
+    "type": "bible",
+    "context": "Proclamation de victoire et d'assurance inébranlable dans l'épître aux Romains.",
+    "reflection": "Aucune peur ne peut résister au sentiment de la présence protectrice de l'Amour."
+  },
+  {
+    "id": 17,
+    "quote": "Car ce n'est pas un esprit de timidité que Dieu nous a donné, mais un esprit de force, d'amour et de sagesse.",
+    "author": "2 Timothée 1:7",
+    "category": "Versets Bibliques",
+    "type": "bible",
+    "context": "Encouragement de saint Paul au jeune Timothée pour raviver le don de Dieu.",
+    "reflection": "Refusez la peur : vous avez reçu la clarté, l'amour et la puissance d'agir."
+  },
+  {
+    "id": 18,
+    "quote": "Jésus lui dit: Je suis le chemin, la vérité, et la vie. Nul ne vient au Père que par moi.",
+    "author": "Jean 14:6",
+    "category": "Versets Bibliques",
+    "type": "bible",
+    "context": "Parole du Christ dans l'Évangile selon saint Jean lors de la dernière Cène.",
+    "reflection": "La vérité n'est pas un dogme abstrait, mais une voie vivante d'amour et de communion."
+  },
+  {
+    "id": 19,
+    "quote": "Car c'est par la grâce que vous êtes sauvés, par le moyen de la foi. Et cela ne vient pas de vous, c'est le don de Dieu.",
+    "author": "Éphésiens 2:8",
+    "category": "Versets Bibliques",
+    "type": "bible",
+    "context": "Lettre aux Éphésiens soulignant la gratuité du salut et du pardon divin.",
+    "reflection": "Accueillez la grâce sans prétention : c'est un cadeau d'amour pur offer à tous."
+  },
+  {
+    "id": 20,
+    "quote": "Je te loue de ce que je suis une créature si merveilleuse. Tes œuvres sont admirables, et mon âme le reconnaît bien.",
+    "author": "Psaume 139:14",
+    "category": "Versets Bibliques",
+    "type": "bible",
+    "context": "Psaume de contemplation célébrant le chef-d'œuvre de la création humaine.",
+    "reflection": "Reconnaissez la beauté et la valeur sacrée de votre propre vie."
+  },
+  {
+    "id": 21,
+    "quote": "Ne vous inquiétez de rien; mais en toute chose faites connaître vos besoins à Dieu par des prières et des supplications, avec des actions de grâces.",
+    "author": "Philippiens 4:6",
+    "category": "Versets Bibliques",
+    "type": "bible",
+    "context": "Exhortation à la paix intérieure par la prière et la gratitude.",
+    "reflection": "Transformez l'anxiété en louange et confiez vos fardeaux avec simplicité."
+  },
+  {
+    "id": 22,
+    "quote": "Mais ceux qui se confient en l'Éternel renouvellent leur force. Ils prennent le vol comme les aigles; Ils courent, et ne se lassent point, Ils marchent, et ne se fatiguent point.",
+    "author": "Ésaïe 40:31",
+    "category": "Versets Bibliques",
+    "type": "bible",
+    "context": "Message de consolation du prophète Ésaïe.",
+    "reflection": "L'attente patiente en Dieu renouvelle nos énergies et déploie les ailes de notre esprit."
+  },
+  {
+    "id": 23,
+    "quote": "Je vous laisse la paix, je vous donne ma paix. Je ne vous donne pas comme le monde donne. Que votre cœur ne se trouble point, et ne s'alarme point.",
+    "author": "Jean 14:27",
+    "category": "Versets Bibliques",
+    "type": "bible",
+    "context": "Testament de paix du Seigneur Jésus à ses disciples.",
+    "reflection": "La paix divine transcende les circonstances extérieures : c'est un sanctuaire calme au-dedans."
+  },
+  {
+    "id": 24,
+    "quote": "Car Dieu a tant aimé le monde qu'il a donné son Fils unique, afin que quiconque croit en lui ne périsse point, mais qu'il ait la vie éternelle.",
+    "author": "Jean 3:16",
+    "category": "Versets Bibliques",
+    "type": "bible",
+    "context": "Le cœur du message de l'Évangile résumant l'amour inconditionnel de Dieu.",
+    "reflection": "L'amour ultime offre la lumière, le pardon et l'éternité à quiconque ouvre son cœur."
+  },
+  {
+    "id": 25,
+    "quote": "Bien-aimés, aimons-nous les uns les autres; car l'amour est de Dieu, et quiconque aime est né de Dieu et connaît Dieu.",
+    "author": "1 Jean 4:7",
+    "category": "Versets Bibliques",
+    "type": "bible",
+    "context": "Première épître de saint Jean expliquant la nature divine de l'amour.",
+    "reflection": "Chaque geste d'amour sincère est un reflet immédiat de la présence divine en nous."
+  },
+  {
+    "id": 26,
+    "quote": "Au reste, frères, que tout ce qui est vrai, tout ce qui est honorable, tout ce qui est juste, tout ce qui est pur, tout ce qui est aimable... soit l'objet de vos pensées.",
+    "author": "Philippiens 4:8",
+    "category": "Versets Bibliques",
+    "type": "bible",
+    "context": "Conseil d'hygiène mentale et spirituelle donné par saint Paul.",
+    "reflection": "Nourrissez votre esprit de ce qui est beau, noble et vertueux pour cultiver la sérénité."
+  },
+  {
+    "id": 27,
+    "quote": "Vous êtes la lumière du monde. Une ville située sur une montagne ne peut être cachée.",
+    "author": "Matthieu 5:14",
+    "category": "Versets Bibliques",
+    "type": "bible",
+    "context": "Sermon sur la montagne de Jésus-Christ.",
+    "reflection": "Laissez briller votre bonté et votre vérité pour éclairer ceux qui vous entourent."
+  },
+  {
+    "id": 28,
+    "quote": "Cherchez premièrement le royaume et la justice de Dieu; et toutes ces choses vous seront données par-dessus.",
+    "author": "Matthieu 6:33",
+    "category": "Versets Bibliques",
+    "type": "bible",
+    "context": "Enseignement de Jésus sur la confiance en la providence.",
+    "reflection": "Priorisez l'essentiel et l'élévation spirituelle : le matériel suivra tout naturellement."
+  },
+  {
+    "id": 29,
+    "quote": "Venez à moi, vous tous qui êtes fatigués et chargés, et je vous donnerai du repos.",
+    "author": "Matthieu 11:28",
+    "category": "Versets Bibliques",
+    "type": "bible",
+    "context": "Invitation tendre et accueillante de Jésus aux cœurs alourdis.",
+    "reflection": "Trouvez un véritable abri et un repos réparateur auprès de la grâce du Sauveur."
+  },
+  {
+    "id": 30,
+    "quote": "Demandez, et l'on vous donnera; cherchez, et vous trouverez; frappez, et l'on vous ouvrira.",
+    "author": "Luc 11:9",
+    "category": "Versets Bibliques",
+    "type": "bible",
+    "context": "Enseignement de Jésus sur la persévérance dans la prière.",
+    "reflection": "La porte de la sagesse et de la bénédiction est toujours ouverte à la recherche sincère."
+  },
+  {
+    "id": 31,
+    "quote": "Que la force me soit donnée de supporter ce qui ne peut être changé et le courage de changer ce qui peut l'être.",
+    "author": "Marc Aurèle",
+    "category": "Grandes Figures",
+    "type": "historical",
+    "context": "Pensées pour moi-même de l'empereur stoïcien Marc Aurèle.",
+    "reflection": "Le discernement entre ce qui dépend de nous et ce qui n'en dépend pas est la clé de la tranquillité de l'âme."
+  },
+  {
+    "id": 32,
+    "quote": "Le bonheur de votre vie dépend de la qualité de vos pensées.",
+    "author": "Marc Aurèle",
+    "category": "Grandes Figures",
+    "type": "historical",
+    "context": "Méditations d'un empereur stoïcien gouvernant l'Empire romain.",
+    "reflection": "Notre monde intérieur façonne notre perception du monde extérieur. Prenez soin de vos pensées."
+  },
+  {
+    "id": 33,
+    "quote": "Ne perds plus de temps à discuter sur ce que doit être un homme bien. Sois-en un.",
+    "author": "Marc Aurèle",
+    "category": "Grandes Figures",
+    "type": "historical",
+    "context": "Précepte de philosophie stoïcienne pratique.",
+    "reflection": "L'action exemplaire vaut mille longs discours théoriques."
+  },
+  {
+    "id": 34,
+    "quote": "La connaissance parle, mais la sagesse écoute.",
+    "author": "Jimi Hendrix",
+    "category": "Grandes Figures",
+    "type": "historical",
+    "context": "Réflexion du célèbre musicien sur l'art de l'attention et du silence.",
+    "reflection": "Celui qui écoute avec prévenance accueille le monde et s'enrichit des vérités d'autrui."
+  },
+  {
+    "id": 35,
+    "quote": "Le plus grand voyageur n'est pas celui qui a fait dix fois le tour du monde, mais celui qui a fait une seule fois le tour de lui-même.",
+    "author": "Mahatma Gandhi",
+    "category": "Grandes Figures",
+    "type": "historical",
+    "context": "Le leader de l'indépendance de l'Inde sur l'exploration de l'âme.",
+    "reflection": "L'introspection véritable révèle des royaumes insoupçonnés de paix et de sagesse."
+  },
+  {
+    "id": 36,
+    "quote": "Vis comme si tu devais mourir demain. Apprends comme si tu devais vivre toujours.",
+    "author": "Mahatma Gandhi",
+    "category": "Grandes Figures",
+    "type": "historical",
+    "context": "Maxime de vie de Gandhi sur la présence attentive et la soif de savoir.",
+    "reflection": "Vivez chaque journée pleinement avec gratitude tout en nourrissant perpétuellement votre esprit."
+  },
+  {
+    "id": 37,
+    "quote": "Il faut toujours viser la lune, car même en cas d'échec, on atterrit dans les étoiles.",
+    "author": "Oscar Wilde",
+    "category": "Grandes Figures",
+    "type": "historical",
+    "context": "Écrivain et poète irlandais réputé pour son esprit visionnaire.",
+    "reflection": "Avoir de grands rêves élève notre destinée au-dessus de la médiocrité."
+  },
+  {
+    "id": 38,
+    "quote": "L'exemplarité n'est pas une façon d'influencer les autres. C'est la seule.",
+    "author": "Albert Schweitzer",
+    "category": "Grandes Figures",
+    "type": "historical",
+    "context": "Médecin, théologien et prix Nobel de la paix.",
+    "reflection": "Soyez l'incarnation vivante des valeurs que vous souhaitez voir rayonner dans le monde."
+  },
+  {
+    "id": 39,
+    "quote": "Le succès n'est pas la clé du bonheur. Le bonheur est la clé du succès. Si vous aimez ce que vous faites, vous réussirez.",
+    "author": "Albert Schweitzer",
+    "category": "Grandes Figures",
+    "type": "historical",
+    "context": "Philosophie de vie centrée sur l'accomplissement intérieur.",
+    "reflection": "L'amour de son travail et la joie d'exister sont le véritable carburant de toute réussite durable."
+  },
+  {
+    "id": 40,
+    "quote": "Au centre de la difficulté se trouve l'opportunité.",
+    "author": "Albert Einstein",
+    "category": "Grandes Figures",
+    "type": "historical",
+    "context": "Physicien théoricien d'une créativité sans égale.",
+    "reflection": "Chaque crise ou défi renferme le germe d'un apprentissage et d'une renaissance."
+  },
+  {
+    "id": 41,
+    "quote": "L'imagination est plus importante que le savoir. Le savoir est limité, tandis que l'imagination embrasse le monde entier.",
+    "author": "Albert Einstein",
+    "category": "Grandes Figures",
+    "type": "historical",
+    "context": "Aphorisme sur la liberté de pensée et la découverte.",
+    "reflection": "L'esprit créatif ouvre des horizons que la simple connaissance intellectuelle ne peut atteindre."
+  },
+  {
+    "id": 42,
+    "quote": "La seule chose dont nous devons avoir peur, c'est la peur elle-même.",
+    "author": "Franklin D. Roosevelt",
+    "category": "Grandes Figures",
+    "type": "historical",
+    "context": "Discours d'investiture présidentiel lors de la Grande Dépression en 1933.",
+    "reflection": "La peur paralyse plus que l'obstacle réel. En la surmontant avec foi, tout devient possible."
+  },
+  {
+    "id": 43,
+    "quote": "Faites que le rêve dévore votre vie afin que la vie ne dévore pas votre rêve.",
+    "author": "Antoine de Saint-Exupéry",
+    "category": "Grandes Figures",
+    "type": "historical",
+    "context": "Écrivain et aviateur français, auteur du Petit Prince.",
+    "reflection": "Gardez une flamme poétique et idéale au cœur de vos jours pour préserver votre noblesse d'âme."
+  },
+  {
+    "id": 44,
+    "quote": "C'est le temps que tu as perdu pour ta rose qui rend ta rose si importante.",
+    "author": "Antoine de Saint-Exupéry",
+    "category": "Grandes Figures",
+    "type": "historical",
+    "context": "Citation emblématique du Petit Prince sur l'amour et le dévouement.",
+    "reflection": "L'amour et l'amitié grandissent par le temps et la présence bienveillante accordés aux êtres chers."
+  },
+  {
+    "id": 45,
+    "quote": "Celui qui déplace une montagne commence par déplacer de petites pierres.",
+    "author": "Confucius",
+    "category": "Grandes Figures",
+    "type": "historical",
+    "context": "Enseignement du grand sage chinois sur la persévérance.",
+    "reflection": "Les grandes réussites naissent de l'accumulation constante de petits efforts quotidiens."
+  },
+  {
+    "id": 46,
+    "quote": "Rien de grand ne s'est accompli dans le monde sans passion.",
+    "author": "Friedrich Hegel",
+    "category": "Grandes Figures",
+    "type": "historical",
+    "context": "Philosophe allemand sur l'énergie créatrice de l'histoire.",
+    "reflection": "Mettez votre cœur et votre enthousiasme ardent dans tout ce que vous entreprenez."
+  },
+  {
+    "id": 47,
+    "quote": "Savoir écouter, c'est posséder, outre le sien, le cerveau des autres.",
+    "author": "Léonard de Vinci",
+    "category": "Grandes Figures",
+    "type": "historical",
+    "context": "Génie de la Renaissance, peintre, inventeur et observateur de la nature.",
+    "reflection": "L'écoute attentive nous ouvre aux richesses et aux perspectives d'autrui."
+  },
+  {
+    "id": 48,
+    "quote": "Rien ne sert de défendre le monde d'hier quand on peut construire le monde de demain.",
+    "author": "Peter Drucker",
+    "category": "Grandes Figures",
+    "type": "historical",
+    "context": "Penseur et théoricien sur le changement et l'avenir.",
+    "reflection": "Tournez votre regard vers l'avenir avec espoir plutôt que de regretter le passé."
+  },
+  {
+    "id": 49,
+    "quote": "Choisissez un travail que vous aimez et vous n'aurez pas à travailler un seul jour de votre vie.",
+    "author": "Confucius",
+    "category": "Sagesse",
+    "type": "historical",
+    "context": "Sagesse orientale ancestrale.",
+    "reflection": "Lorsque notre activité est alignée avec notre passion, le travail devient une célébration."
+  },
+  {
+    "id": 50,
+    "quote": "Soyez le changement que vous voulez voir dans le monde.",
+    "author": "Mahatma Gandhi",
+    "category": "Grandes Figures",
+    "type": "historical",
+    "context": "Philosophie de la non-violence et de l'engagement personnel.",
+    "reflection": "La transformation globale commence par la transformation individuelle de notre propre cœur."
+  }
+]
